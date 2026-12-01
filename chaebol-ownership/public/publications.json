@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-11-30T02:47:28.115Z",
+ "updatedAt": "2026-12-01T10:00:07.013Z",
  "items": [
+  {
+   "id": "issue-point-49953",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "조립하고 움직이는 의료시설, 의료취약지에서 활용하려면?",
+   "date": "2026-12-01",
+   "meta": "이슈와논점 2553호 · 한진옥",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49953",
+   "tracks": [],
+   "keywords": [
+    "의료"
+   ]
+  },
   {
    "id": "nars-analysis-49914",
    "sourceId": "nars-analysis",
@@ -31,7 +44,7 @@
    "sourceName": "연구보고서(이슈와 논점)",
    "title": "거부권과 견제 사이, 트럼프 행정부 후반기 전망: 2026년 미국 중간선거 결과와 대미 의회외교 강화 등 정책적 함의",
    "date": "2026-11-26",
-   "meta": "이슈와논점 · 송진미,김도희",
+   "meta": "이슈와논점 2552호 · 송진미,김도희",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49903",
    "tracks": [],
    "keywords": [
@@ -442,17 +455,6 @@
    "date": "2026-09-23",
    "meta": "이슈와논점 2534호 · 김현정",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49651",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "issue-point-49648",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "교원 등의 아동학대 신고 사건 처리 절차 개선 방안-형사절차의 종결 방식과 피해아동 보호절차의 분리를 중심으로",
-   "date": "2026-09-22",
-   "meta": "이슈와논점 2533호 · 김범주,김혜미",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49648",
    "tracks": [],
    "keywords": []
   },
