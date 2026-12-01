@@ -1319,10 +1319,16 @@ function initTouchDrag(){
 
 // === 랜덤 채우기 ===
 // 랜덤 채우기에서 제외할 키워드 (대동제 등 일회성 행사)
-const FILL_EXCLUDE_KEYWORDS=['대동제','축제','교육환경개선공사','교육환경개선'];
-function isExcludedTask(desc){
+const FILL_EXCLUDE_KEYWORDS=['대동제','대동재','축제','축재','페스티벌','festival','교육환경개선공사','교육환경개선'];
+// 2026-11-30(월) 주 보고서부터: 판넬(패널) 설치·철거 작업도 제외
+const PANEL_EXCLUDE_FROM=new Date(2026,10,30);
+function isPanelInstallTask(desc){const d=String(desc).replace(/\s+/g,'');return /판넬|패널/.test(d)&&/설치|철거/.test(d);}
+function isExcludedTask(desc,weekMonday){
   if(!desc)return false;
-  return FILL_EXCLUDE_KEYWORDS.some(kw=>desc.includes(kw));
+  const low=String(desc).toLowerCase().replace(/\s+/g,''); // 띄어쓰기·대소문자 무시 (예: '대동 제', 'Festival')
+  if(FILL_EXCLUDE_KEYWORDS.some(kw=>low.includes(kw.toLowerCase())))return true;
+  if(weekMonday&&weekMonday>=PANEL_EXCLUDE_FROM&&isPanelInstallTask(desc))return true;
+  return false;
 }
 function fillRandom(){
   // 최근 1~2주 키 계산 (제외 대상)
@@ -1342,13 +1348,14 @@ function fillRandom(){
   });
   // 나머지 주에서 작업 풀 수집
   const pool=[];const seen=new Set();
+  const fillMonday=getMonday(); // 채우는 주의 월요일 (판넬 설치·철거 제외 기준)
   for(let i=0;i<localStorage.length;i++){
     const k=localStorage.key(i);
     if(!k.startsWith('ws3_week_'))continue;
     if(recentKeys.has(k))continue;
     try{const wd=JSON.parse(localStorage.getItem(k));
       wd.forEach(d=>d.tasks.forEach(t=>{
-        if(t.desc&&t.desc.trim()&&!recentDescs.has(t.desc.trim())&&!isExcludedTask(t.desc)){
+        if(t.desc&&t.desc.trim()&&!recentDescs.has(t.desc.trim())&&!isExcludedTask(t.desc,fillMonday)){
           const key=t.desc.trim()+'|||'+(t.building||'');
           if(!seen.has(key)){seen.add(key);pool.push({desc:t.desc.trim(),building:t.building||''});}
         }
