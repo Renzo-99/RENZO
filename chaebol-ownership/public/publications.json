@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-01T10:00:07.013Z",
+ "updatedAt": "2026-12-02T16:53:05.547Z",
  "items": [
+  {
+   "id": "nars-analysis-49956",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "AI 돌봄기술, 어떻게 지속가능한 돌봄체계로 연결할 것인가?",
+   "date": "2026-12-02",
+   "meta": "NARS 현안분석 444호 · 이윤경",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49956",
+   "tracks": [],
+   "keywords": [
+    "AI"
+   ]
+  },
+  {
+   "id": "issue-point-49963",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "기후위기 시대, 국가유산보호 정책은 어떻게 달라져야 하나 EU·영국·일본 사례로 본 정책 변화 방향",
+   "date": "2026-12-02",
+   "meta": "이슈와논점 2554호 · 유의정",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49963",
+   "tracks": [],
+   "keywords": [
+    "기후"
+   ]
+  },
   {
    "id": "issue-point-49953",
    "sourceId": "issue-point",
@@ -235,17 +261,6 @@
    ]
   },
   {
-   "id": "publication-49883",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "2026년도 입법 및 정책 제안대회 수상작품집",
-   "date": "2026-11-06",
-   "meta": "기타자료 · 김용두 외 17인",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=49883",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "issue-point-49832",
    "sourceId": "issue-point",
    "sourceName": "연구보고서(이슈와 논점)",
@@ -448,17 +463,6 @@
    ]
   },
   {
-   "id": "issue-point-49651",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "평화경제특별구역 조성 성공하려면?",
-   "date": "2026-09-23",
-   "meta": "이슈와논점 2534호 · 김현정",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49651",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "nars-analysis-49641",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -589,17 +593,6 @@
    "keywords": [
     "노동"
    ]
-  },
-  {
-   "id": "nars-analysis-49429",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "재사용 유리병은 왜 1회용 용기로 대체되고 있는가?",
-   "date": "2026-07-09",
-   "meta": "NARS 현안분석 424호 · 김경민",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49429",
-   "tracks": [],
-   "keywords": []
   },
   {
    "id": "impact-analysis-49384",
@@ -1023,7 +1016,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 4
+   "count": 3
   }
  ]
 }
