@@ -1,6 +1,17 @@
 {
- "updatedAt": "2026-12-02T16:53:05.547Z",
+ "updatedAt": "2026-12-03T21:02:23.887Z",
  "items": [
+  {
+   "id": "issue-point-49979",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "국민주권 실현을 위한 국회 청원심사, 어떻게 개선할 것인가?",
+   "date": "2026-12-03",
+   "meta": "이슈와논점 2555호 · 전진영",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49979",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "nars-analysis-49956",
    "sourceId": "nars-analysis",
@@ -444,23 +455,6 @@
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=49679",
    "tracks": [],
    "keywords": []
-  },
-  {
-   "id": "issue-point-49669",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "미국 관세정책의 판단 대상 확대와 국내 법제의 통상리스크 - ‘강제노동 301조’ 측면에서 본 한국의 대응 과제",
-   "date": "2026-09-28",
-   "meta": "이슈와논점 2535호 · 최정윤",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49669",
-   "tracks": [
-    "trade"
-   ],
-   "keywords": [
-    "통상",
-    "관세",
-    "노동"
-   ]
   },
   {
    "id": "nars-analysis-49641",
