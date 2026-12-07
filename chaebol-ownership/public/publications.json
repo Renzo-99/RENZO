@@ -1,6 +1,43 @@
 {
- "updatedAt": "2026-12-06T02:28:45.150Z",
+ "updatedAt": "2026-12-07T02:42:39.283Z",
  "items": [
+  {
+   "id": "issue-point-50007",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "반복되는 지방의료원 관련 입법 논의, 제22대 국회의 과제는? 지방의료원 관련 법률안의 발의·심사 현황과 미해결 입법과제",
+   "date": "2026-12-07",
+   "meta": "이슈와논점 2557호 · 한진옥",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50007",
+   "tracks": [],
+   "keywords": [
+    "의료"
+   ]
+  },
+  {
+   "id": "publication-50005",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "한준호 의원·최형두 의원, 국회입법조사처 공동 세미나 -AI 보안 위험 대응을 위한 과제",
+   "date": "2026-12-07",
+   "meta": "NARS 브리프 188호 · 박소영",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50005",
+   "tracks": [],
+   "keywords": [
+    "AI"
+   ]
+  },
+  {
+   "id": "issue-point-50004",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "외국인 아동 출생등록제도 미도입, 인권사각지대로 둘 것인가? - 헌법재판소 결정과 입법과제 -",
+   "date": "2026-12-06",
+   "meta": "이슈와논점 2556호 · 한경석",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50004",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "issue-point-49979",
    "sourceId": "issue-point",
@@ -405,32 +442,6 @@
    "date": "2026-10-07",
    "meta": "NARS 현안분석 434호 · 김혜미,이상은",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49713",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "issue-point-49715",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "불법사금융의 현황과 근절을 위한 개선 방안 모색",
-   "date": "2026-10-07",
-   "meta": "이슈와논점 2537호 · 김광현,김대성",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49715",
-   "tracks": [
-    "finance"
-   ],
-   "keywords": [
-    "금융"
-   ]
-  },
-  {
-   "id": "issue-point-49711",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "농지 전수조사, 서두른 만큼 놓친 것들 : 속도전과 정쟁의 과열을 넘어 지금 해야 할 이야기에 관하여",
-   "date": "2026-10-06",
-   "meta": "이슈와논점 2536호 · 김규호",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49711",
    "tracks": [],
    "keywords": []
   },
@@ -1010,7 +1021,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 3
+   "count": 4
   }
  ]
 }
