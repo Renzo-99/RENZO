@@ -1,6 +1,56 @@
 {
- "updatedAt": "2026-12-07T02:42:39.283Z",
+ "updatedAt": "2026-12-08T07:10:34.991Z",
  "items": [
+  {
+   "id": "nars-analysis-50011",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "직장 내 괴롭힘 제도의 적용범위는 어디까지 확대되어야 하는가-ILO 제190호 협약 비준 논의를 계기로 본 법제 개선방안과 사회적 대화의 필요성",
+   "date": "2026-12-08",
+   "meta": "NARS 현안분석 445호 · 차동욱",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50011",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50014",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "정부출연연구기관 첫 기본계획, 무엇을 준비해야 하나? 타 정책과 연계, 출연연 의견 반영, 하위 규범 정비를 중심으로",
+   "date": "2026-12-08",
+   "meta": "이슈와논점 2559호 · 권성훈",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50014",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "publication-50012",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "국회입법조사처·이강일 의원실·김재섭 의원실 정책토론회 공동 개최 -보험금청구권신탁 제도개선 정책토론회",
+   "date": "2026-12-08",
+   "meta": "NARS 브리프 189호 · 장영진",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50012",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50009",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "미국 바이낸스(Binance) 사태로 본 북한의 사이버 금융 해킹과 우리의 대응 과제",
+   "date": "2026-12-07",
+   "meta": "이슈와논점 2558호 · 이승열",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50009",
+   "tracks": [
+    "security",
+    "finance"
+   ],
+   "keywords": [
+    "북한",
+    "금융"
+   ]
+  },
   {
    "id": "issue-point-50007",
    "sourceId": "issue-point",
@@ -413,28 +463,6 @@
    "keywords": []
   },
   {
-   "id": "issue-point-49723",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "건축정책 논의 20년, 성과와 과제 ① 우리 건축·시설물에서 걸작이 나오지 못하는 이유",
-   "date": "2026-10-08",
-   "meta": "이슈와논점 2539호 · 박인숙",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49723",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "issue-point-49721",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "미래대응기금의 주요 쟁점과 입법과제",
-   "date": "2026-10-08",
-   "meta": "이슈와논점 2538호 · 안중기",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49721",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "nars-analysis-49713",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -584,19 +612,6 @@
    "keywords": [
     "재정",
     "건강보험"
-   ]
-  },
-  {
-   "id": "nars-analysis-49437",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "장애인 노동의 가치는 어떻게 평가되어야 하는가 장애인 최저임금 적용 제외 제도의 재검토 필요성과 방향성",
-   "date": "2026-07-13",
-   "meta": "NARS 현안분석 425호 · 구슬이,권다영",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49437",
-   "tracks": [],
-   "keywords": [
-    "노동"
    ]
   },
   {
@@ -1021,7 +1036,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 4
+   "count": 5
   }
  ]
 }
