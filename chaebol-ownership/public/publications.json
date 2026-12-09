@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-08T07:10:34.991Z",
+ "updatedAt": "2026-12-09T05:56:58.237Z",
  "items": [
+  {
+   "id": "nars-analysis-50037",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "시설물 생애주기 관리를 위한 해체공사",
+   "date": "2026-12-09",
+   "meta": "NARS 현안분석 446호 · 김진수",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50037",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50023",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "2026 선전 APEC 정상회의 결과와 의회외교 전략",
+   "date": "2026-12-09",
+   "meta": "이슈와논점 2561호 · 김예경",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50023",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50021",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "2026년 석유수급 위기 대응체계의 개선과제 - 석유최고가격제·비축유 활용 및 위기단계별 정책운영을 중심으로",
+   "date": "2026-12-09",
+   "meta": "이슈와논점 2560호 · 이규민",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50021",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "nars-analysis-50011",
    "sourceId": "nars-analysis",
@@ -213,19 +246,6 @@
    "keywords": []
   },
   {
-   "id": "publication-49893",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "국회입법조사처·한국정당학회·한국선거학회 공동 세미나 - 국회의원 선거제도와 정당공천 개혁방향",
-   "date": "2026-11-23",
-   "meta": "NARS 브리프 185호 · 한은수",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=49893",
-   "tracks": [],
-   "keywords": [
-    "선거"
-   ]
-  },
-  {
    "id": "policy-report-49891",
    "sourceId": "policy-report",
    "sourceName": "연구보고서(입법·정책보고서)",
@@ -430,28 +450,6 @@
    "keywords": []
   },
   {
-   "id": "issue-point-49757",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "건축정책 논의 20년, 성과와 과제 ② 「건축서비스산업 진흥법」 개정 방향 검토",
-   "date": "2026-10-15",
-   "meta": "이슈와논점 2541호 · 박인숙",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49757",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "issue-point-49754",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "기본사회 제도화, 왜 지금 논의되고 있나?",
-   "date": "2026-10-14",
-   "meta": "이슈와논점 2540호 · 정경윤,류영아",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49754",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "nars-analysis-49752",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -575,17 +573,6 @@
    "date": "2026-08-24",
    "meta": "NARS 현안분석 427호 · 이상은,김혜미",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49544",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "nars-analysis-49518",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "한국 민주주의, 지수로 읽는 성과와 한계 주요 민주주의 지수 비교를 통한 다차원적 진단",
-   "date": "2026-08-11",
-   "meta": "NARS 현안분석 426호 · 유지영,김현아",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49518",
    "tracks": [],
    "keywords": []
   },
@@ -1036,7 +1023,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 5
+   "count": 4
   }
  ]
 }
