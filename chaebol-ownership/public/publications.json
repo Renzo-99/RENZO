@@ -1,6 +1,41 @@
 {
- "updatedAt": "2026-12-09T05:56:58.237Z",
+ "updatedAt": "2026-12-10T09:49:01.898Z",
  "items": [
+  {
+   "id": "issue-point-50044",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "“공공기관 기능개혁 추진방안”의 쟁점과 향후 과제",
+   "date": "2026-12-10",
+   "meta": "이슈와논점 2564호 · 이호연",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50044",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50045",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "초광역특구 노동특례 논의의 쟁점과 과제",
+   "date": "2026-12-10",
+   "meta": "이슈와논점 2563호 · 차동욱",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50045",
+   "tracks": [],
+   "keywords": [
+    "노동"
+   ]
+  },
+  {
+   "id": "issue-point-50043",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "일본은 글로벌 사우스와의 협력을 어떻게 전략화하고 있는가? - 대(對) 글로벌사우스 의회외교 강화와 정책적 시사점 -",
+   "date": "2026-12-10",
+   "meta": "이슈와논점 2562호 · 박명희",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50043",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "nars-analysis-50037",
    "sourceId": "nars-analysis",
@@ -209,19 +244,6 @@
    ]
   },
   {
-   "id": "publication-49906",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "고민정 의원·이인선 의원·강경숙 의원, 국회입법조사처, 교육부, 한국연구재단 공동 정책 토론회- AI시대, 인문사회과학과 함께 설계하다 新인문주의와 인문사회학술연구의 역할",
-   "date": "2026-11-26",
-   "meta": "NARS 브리프 187호 · 조인식",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=49906",
-   "tracks": [],
-   "keywords": [
-    "AI"
-   ]
-  },
-  {
    "id": "issue-point-49897",
    "sourceId": "issue-point",
    "sourceName": "연구보고서(이슈와 논점)",
@@ -233,17 +255,6 @@
    "keywords": [
     "재정"
    ]
-  },
-  {
-   "id": "publication-49896",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "국회의장직속 기본사회자문위원회정책 간담회(제3,4차 전체회의)- 국회의장직속 기본사회 자문위원회 정책 간담회 논의 결과와 과제",
-   "date": "2026-11-24",
-   "meta": "NARS 브리프 186호 · 류영아",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=49896",
-   "tracks": [],
-   "keywords": []
   },
   {
    "id": "policy-report-49891",
@@ -379,33 +390,6 @@
    ]
   },
   {
-   "id": "issue-point-49832",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "가상자산에 대한 과세 이대로 시행할 것인가? - 과세체계의 문제점을 중심으로 -",
-   "date": "2026-11-05",
-   "meta": "이슈와논점 2544호 · 김태경,임재범",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49832",
-   "tracks": [],
-   "keywords": [
-    "가상자산"
-   ]
-  },
-  {
-   "id": "issue-point-49778",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "인공지능(AI) 기반 학생부 분석 서비스 규제의 쟁점과 과제 - 학교생활기록의 상업적 이용 제한 규정(「초ㆍ중등교육법」 제25조의2)을 중심으로",
-   "date": "2026-10-20",
-   "meta": "이슈와논점 2543호 · 김범주",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49778",
-   "tracks": [],
-   "keywords": [
-    "AI",
-    "인공지능"
-   ]
-  },
-  {
    "id": "nars-analysis-49771",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -435,17 +419,6 @@
    "date": "2026-10-16",
    "meta": "NARS 현안분석 436호 · 김범주,백지연",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49761",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "issue-point-49759",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "특별사법경찰에 대한 검사 수사지휘 폐지와 향후과제(Ⅰ) -지도·조언을 통한 새로운 협력체계의 정착을 중심으로",
-   "date": "2026-10-15",
-   "meta": "이슈와논점 2542호 · 김혜미",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49759",
    "tracks": [],
    "keywords": []
   },
@@ -1023,7 +996,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 4
+   "count": 2
   }
  ]
 }
