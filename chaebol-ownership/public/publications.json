@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-10T09:49:01.898Z",
+ "updatedAt": "2026-12-11T10:57:47.289Z",
  "items": [
+  {
+   "id": "nars-analysis-50050",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "포장의 생산부터 폐기까지: 통합 관리를 위한 법체계 정비 방안-EU PPWR의 시사점을 중심으로",
+   "date": "2026-12-11",
+   "meta": "NARS 현안분석 447호 · 김경민",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50050",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50048",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "기본사회 주요 국내외 사례분석과 시사점",
+   "date": "2026-12-11",
+   "meta": "이슈와논점 2566호 · 정경윤,류영아",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50048",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50046",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "인구감소지역 재지정, 인구 변화와 향후 과제",
+   "date": "2026-12-11",
+   "meta": "이슈와논점 2565호 · 하혜영",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50046",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "issue-point-50044",
    "sourceId": "issue-point",
@@ -351,21 +384,6 @@
    ]
   },
   {
-   "id": "issue-point-49861",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "2026년 그린란드 방위협정의 내용과 함의-북극 안보화 심화와 우리나라에 대한 시사점",
-   "date": "2026-11-11",
-   "meta": "이슈와논점 2546호 · 심성은",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49861",
-   "tracks": [
-    "security"
-   ],
-   "keywords": [
-    "안보"
-   ]
-  },
-  {
    "id": "nars-analysis-49858",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -375,19 +393,6 @@
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49858",
    "tracks": [],
    "keywords": []
-  },
-  {
-   "id": "issue-point-49838",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "자발적 퇴사 청년 대상 실업급여 도입논란은 무엇을 놓치고 있나? 제도 밖 청년 보호와 실질적인 청년 고용 지원 방안 모색 필요성",
-   "date": "2026-11-08",
-   "meta": "이슈와논점 2545호 · 구슬이,권다영",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49838",
-   "tracks": [],
-   "keywords": [
-    "고용"
-   ]
   },
   {
    "id": "nars-analysis-49771",
@@ -535,17 +540,6 @@
    "date": "2026-08-25",
    "meta": "NARS 현안분석 428호 · 하혜영",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49546",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "nars-analysis-49544",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "소년보호처분, ‘처벌의 시간’이 아닌 ‘변화의 시간’이 되려면 ① 결국 사회로 돌아올 소년범들을 위한 교화체계 내실화",
-   "date": "2026-08-24",
-   "meta": "NARS 현안분석 427호 · 이상은,김혜미",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49544",
    "tracks": [],
    "keywords": []
   },
