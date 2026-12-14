@@ -1,6 +1,56 @@
 {
- "updatedAt": "2026-12-13T09:11:30.706Z",
+ "updatedAt": "2026-12-14T09:34:19.952Z",
  "items": [
+  {
+   "id": "issue-point-50055",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "생애주기 관점의 소득재분배 효과와 조세정책 방향",
+   "date": "2026-12-14",
+   "meta": "이슈와논점 2567호 · 이예지",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50055",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "policy-report-50057",
+   "sourceId": "policy-report",
+   "sourceName": "연구보고서(입법·정책보고서)",
+   "title": "고령자 고위험 다제약물 관리의 입법공백과 개선과제 ‘약물 종합검토’, 처방조정 연계 및 사후관리의 연속성을 중심으로",
+   "date": "2026-12-14",
+   "meta": "NARS 입법·정책 189호 · 김은정",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=50057",
+   "tracks": [],
+   "keywords": [
+    "제약"
+   ]
+  },
+  {
+   "id": "publication-50054",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "국회입법조사처·통일부 공동 개최 세미나 -갈등을 넘어 한반도 평화공존의 제도화를 위한 국회의 역할",
+   "date": "2026-12-14",
+   "meta": "NARS 브리프 · 이승열",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50054",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "nars-analysis-50052",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "프랑스 대규모 시위와2027년 대선 전망: 극우 집권 가능성과 유럽 및 한국 외교안보 정책에 대한 시사점",
+   "date": "2026-12-13",
+   "meta": "NARS 현안분석 448호 · 심성은",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50052",
+   "tracks": [
+    "security"
+   ],
+   "keywords": [
+    "안보"
+   ]
+  },
   {
    "id": "nars-analysis-50050",
    "sourceId": "nars-analysis",
@@ -371,19 +421,6 @@
    "keywords": []
   },
   {
-   "id": "issue-point-49864",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "「지역필수의료법」 시행, 시·도 정책역량을 어떻게 뒷받침할 것인가? 보건의료 정책지원조직으로서 공공보건의료지원단의 역할과 과제",
-   "date": "2026-11-11",
-   "meta": "이슈와논점 2547호 · 한진옥",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49864",
-   "tracks": [],
-   "keywords": [
-    "의료"
-   ]
-  },
-  {
    "id": "nars-analysis-49858",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -529,17 +566,6 @@
    "date": "2026-08-26",
    "meta": "NARS 현안분석 429호 · 김은정",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49551",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "nars-analysis-49546",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "「지방의회법안」의 주요 쟁점과 고려사항",
-   "date": "2026-08-25",
-   "meta": "NARS 현안분석 428호 · 하혜영",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49546",
    "tracks": [],
    "keywords": []
   },
@@ -742,19 +768,6 @@
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=48333",
    "tracks": [],
    "keywords": []
-  },
-  {
-   "id": "policy-report-48263",
-   "sourceId": "policy-report",
-   "sourceName": "연구보고서(입법·정책보고서)",
-   "title": "지방소멸 대응책, 생활인구 제도의 성공 과제 : 지역 방문 넘어 체류·정주로 재설계",
-   "date": "2025-10-13",
-   "meta": "NARS 입법·정책 169호 · 하혜영",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=48263",
-   "tracks": [],
-   "keywords": [
-    "지방소멸"
-   ]
   },
   {
    "id": "impact-analysis-48041",
@@ -990,7 +1003,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 2
+   "count": 3
   }
  ]
 }
