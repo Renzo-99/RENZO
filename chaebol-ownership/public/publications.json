@@ -1,6 +1,41 @@
 {
- "updatedAt": "2026-12-14T09:34:19.952Z",
+ "updatedAt": "2026-12-15T15:30:35.043Z",
  "items": [
+  {
+   "id": "nars-analysis-50060",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "제조업 중소기업 AI전환 실태와 지원사업 현황 및 개선과제",
+   "date": "2026-12-15",
+   "meta": "NARS 현안분석 449호 · 박충렬",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50060",
+   "tracks": [],
+   "keywords": [
+    "AI"
+   ]
+  },
+  {
+   "id": "policy-report-50062",
+   "sourceId": "policy-report",
+   "sourceName": "연구보고서(입법·정책보고서)",
+   "title": "제22대 국회 전반기 입법활동 분석 : 제21대 국회 전반기와 비교를 중심으로",
+   "date": "2026-12-15",
+   "meta": "NARS 입법·정책 190호 · 전진영,김현아",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=50062",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "publication-50059",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "노인 자살 고위험군 조기발견 체계와 인권보장 방안 모색",
+   "date": "2026-12-15",
+   "meta": "NARS 브리프 191호 · 이윤경",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50059",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "issue-point-50055",
    "sourceId": "issue-point",
@@ -31,7 +66,7 @@
    "sourceName": "국회입법조사처_발간물",
    "title": "국회입법조사처·통일부 공동 개최 세미나 -갈등을 넘어 한반도 평화공존의 제도화를 위한 국회의 역할",
    "date": "2026-12-14",
-   "meta": "NARS 브리프 · 이승열",
+   "meta": "NARS 브리프 190호 · 이승열",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50054",
    "tracks": [],
    "keywords": []
@@ -213,19 +248,6 @@
    "tracks": [],
    "keywords": [
     "의료"
-   ]
-  },
-  {
-   "id": "publication-50005",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "한준호 의원·최형두 의원, 국회입법조사처 공동 세미나 -AI 보안 위험 대응을 위한 과제",
-   "date": "2026-12-07",
-   "meta": "NARS 브리프 188호 · 박소영",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50005",
-   "tracks": [],
-   "keywords": [
-    "AI"
    ]
   },
   {
@@ -559,17 +581,6 @@
    "keywords": []
   },
   {
-   "id": "nars-analysis-49551",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "해외 의사조력사 제도 유형과 국내 입법의 방향성 검토",
-   "date": "2026-08-26",
-   "meta": "NARS 현안분석 429호 · 김은정",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49551",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "policy-report-49521",
    "sourceId": "policy-report",
    "sourceName": "연구보고서(입법·정책보고서)",
@@ -757,17 +768,6 @@
    "keywords": [
     "고용"
    ]
-  },
-  {
-   "id": "policy-report-48333",
-   "sourceId": "policy-report",
-   "sourceName": "연구보고서(입법·정책보고서)",
-   "title": "미등록 이주아동 지원을 위한 입법·정책적 대응 방향과 향후 과제",
-   "date": "2025-10-26",
-   "meta": "NARS 입법·정책 170호 · 박선권",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=48333",
-   "tracks": [],
-   "keywords": []
   },
   {
    "id": "impact-analysis-48041",
