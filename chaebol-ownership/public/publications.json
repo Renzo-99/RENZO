@@ -1,6 +1,53 @@
 {
- "updatedAt": "2026-12-15T15:30:35.043Z",
+ "updatedAt": "2026-12-16T09:32:16.637Z",
  "items": [
+  {
+   "id": "issue-point-50068",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "AI 시대, 일자리 변화를 어떻게 포착할 것인가? AI 고용영향 모니터링의 현황과 과제",
+   "date": "2026-12-16",
+   "meta": "이슈와논점 2569호 · 손혜원",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50068",
+   "tracks": [],
+   "keywords": [
+    "AI",
+    "고용"
+   ]
+  },
+  {
+   "id": "issue-point-50066",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "성인이 사라졌을 때, 법은 어디에 있는가? 실종성인 대응체계 정비를 위한 입법과제",
+   "date": "2026-12-16",
+   "meta": "이슈와논점 2568호 · 김가은",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50066",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "publication-50070",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "국회의장직속 기본사회 자문위원회 공동 주최 - 2026 기본사회 국제포럼 주요 논의와 향후 과제",
+   "date": "2026-12-16",
+   "meta": "NARS 브리프 193호 · 류영아",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50070",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "publication-50065",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "국회입법조사처 대통령직속 빛의위원회 공동 개최 국민주권의 날(12.3) 기념 세미나 -국회 권한 침해사를 통해 본 헌정 위기 극복",
+   "date": "2026-12-16",
+   "meta": "NARS 브리프 192호 · 안은진",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50065",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "nars-analysis-50060",
    "sourceId": "nars-analysis",
@@ -210,17 +257,6 @@
    "keywords": []
   },
   {
-   "id": "publication-50012",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "국회입법조사처·이강일 의원실·김재섭 의원실 정책토론회 공동 개최 -보험금청구권신탁 제도개선 정책토론회",
-   "date": "2026-12-08",
-   "meta": "NARS 브리프 189호 · 장영진",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50012",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "issue-point-50009",
    "sourceId": "issue-point",
    "sourceName": "연구보고서(이슈와 논점)",
@@ -386,19 +422,6 @@
    ]
   },
   {
-   "id": "issue-point-49880",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "퇴직연금 500조의 역설, 여전히 ‘연금’이 되지 못하는 이유 노사정 합의로 본 기금형 활성화와 사외적립 의무화의 과제",
-   "date": "2026-11-17",
-   "meta": "이슈와논점 2549호 · 한인상",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49880",
-   "tracks": [],
-   "keywords": [
-    "연금"
-   ]
-  },
-  {
    "id": "policy-report-49876",
    "sourceId": "policy-report",
    "sourceName": "연구보고서(입법·정책보고서)",
@@ -428,17 +451,6 @@
    "date": "2026-11-12",
    "meta": "NARS 현안분석 440호 · 노세현",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49870",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "issue-point-49869",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "물산업 지원체계 개편의 쟁점과 입법과제: 「물산업진흥법」의 입법취지를 중심으로",
-   "date": "2026-11-12",
-   "meta": "이슈와논점 2548호 · 김경민",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49869",
    "tracks": [],
    "keywords": []
   },
@@ -1003,7 +1015,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 3
+   "count": 4
   }
  ]
 }
