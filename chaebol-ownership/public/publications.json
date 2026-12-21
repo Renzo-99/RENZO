@@ -1,6 +1,17 @@
 {
- "updatedAt": "2026-12-19T23:56:03.060Z",
+ "updatedAt": "2026-12-21T00:32:16.771Z",
  "items": [
+  {
+   "id": "issue-point-50127",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "시와 군을 가르는 30일, 예비후보자등록 개시일 차이의 쟁점과 과제",
+   "date": "2026-12-20",
+   "meta": "이슈와논점 2570호 · 송진미",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50127",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "nars-analysis-50074",
    "sourceId": "nars-analysis",
@@ -429,19 +440,6 @@
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=49891",
    "tracks": [],
    "keywords": []
-  },
-  {
-   "id": "issue-point-49886",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "의료취약지, 현행 지정기준으로 충분한가 - 취약도 평가와 지원체계의 연계를 고려한 지정기준 재설계",
-   "date": "2026-11-19",
-   "meta": "이슈와논점 2550호 · 한진옥,김은정",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49886",
-   "tracks": [],
-   "keywords": [
-    "의료"
-   ]
   },
   {
    "id": "policy-report-49876",
