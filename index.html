@@ -717,13 +717,13 @@ function checkLocalStorage(){
 // === 초기화 ===
 async function init(){
   if(!checkLocalStorage()){
-    loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();
+    loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();autoGroupProductsOnce();
     recalcNextId();
     goToday();renderFilterBar();renderInventory();renderAlerts();
     setupPlanReminderWatch();
     return;
   }
-  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();
+  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();autoGroupProductsOnce();
   recalcNextId();
   goToday();renderFilterBar();renderInventory();renderAlerts();
   // 클라우드 자동 동기화 제거 — localStorage가 주 저장소
@@ -954,7 +954,7 @@ function performUndo(){
     else localStorage.setItem(key,data);
   }
   // 메모리 변수 재로드
-  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();
+  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();autoGroupProductsOnce();
   recalcNextId();loadWeek();renderReport();renderFilterBar();renderInventory();renderAlerts();
   if(currentTab==='history')renderHistory();
   if(currentTab==='tasks')renderTaskHistory();
@@ -1780,6 +1780,7 @@ function openProductManager(){
     let h='<div class="modal wide"><h2>⚙️ 품목 관리 <span style="font-size:12px;font-weight:400;color:var(--gray-500);margin-left:auto">총 '+products.length+'개</span></h2>';
     h+='<div style="display:flex;gap:8px;margin-bottom:12px">';
     h+='<input style="flex:1" placeholder="품목 검색..." value="'+esc(sq)+'" oninput="window._pmSearch(this.value)">';
+    h+='<button class="btn btn-outline" onclick="groupSimilarFromManager()" title="이름이 비슷한 품목(경첩, 손잡이, 환풍기 등)을 붙여 놓고 번호를 다시 매깁니다">🧩 비슷한 것끼리 묶기</button>';
     h+='<button class="btn btn-blue" onclick="openProductForm(null)">+ 새 품목</button>';
     h+='</div>';
     h+='<p class="pm-hint">'+(canDrag?'⠿ 손잡이를 끌어서 순서를 바꾸면 품목코드가 자동으로 다시 매겨집니다 (같은 분류 안에서)':'검색 중에는 순서를 바꿀 수 없습니다')+'</p>';
@@ -1809,6 +1810,47 @@ function openProductManager(){
   render();
 }
 const CAT_LABEL={A:'철물',B:'목재'};
+// === 비슷한 품목 묶기 ===
+// 이름으로 종류를 알아내 같은 종류끼리 붙임 (분류 안에서, 종류는 처음 나온 순서, 종류 안은 지금 순서 유지)
+const PRODUCT_FAMILIES=[
+  ['도어록',/도어록/],['도어클로저',/도어클로저|도어체크/],['플로어힌지',/플로어힌지/],['스토퍼',/스토퍼|문발굽/],
+  ['잠금장치',/잠금|보조키|꽂이쇠/],['경첩',/경첩/],['손잡이',/손잡이/],['환풍기',/환풍기/],['방충망',/방충망/],
+  ['라왕',/라왕/],['방부목',/방부목/],['합판',/합판/],['무두못',/무두못/],['못',/못/],['접착·마감',/본드|실러|도료|페인트|스테인|오일/]
+];
+function productFamily(p){
+  const n=String(p.name||'');
+  for(const [k,re] of PRODUCT_FAMILIES)if(re.test(n))return k;
+  return (n.split(/[_(\s]/)[0]||n).replace(/[\d.*×xX]+.*$/,'')||n; // 그 밖: 이름 앞부분
+}
+function groupSimilarProducts(){
+  const firstIdx=new Map();
+  products.forEach((p,i)=>{const k=p.cat+'|'+productFamily(p);if(!firstIdx.has(k))firstIdx.set(k,i);});
+  const pos=new Map(products.map((p,i)=>[p,i]));
+  products.sort((a,b)=>{
+    const ra=a.cat==='A'?0:a.cat==='B'?1:2, rb=b.cat==='A'?0:b.cat==='B'?1:2;
+    if(ra!==rb)return ra-rb;
+    const ga=firstIdx.get(a.cat+'|'+productFamily(a)), gb=firstIdx.get(b.cat+'|'+productFamily(b));
+    return ga-gb||pos.get(a)-pos.get(b);
+  });
+  renumberProducts();
+}
+function groupSimilarFromManager(){
+  const before=products.map(p=>p.id).join();
+  groupSimilarProducts();
+  if(products.map(p=>p.id).join()===before){toast('이미 비슷한 것끼리 모여 있습니다');return;}
+  saveProducts();renderInventory();renderAlerts();openProductManager();
+}
+// 처음 한 번 자동으로 묶기 (공유 저장은 서버 내용을 받은 뒤에만)
+function autoGroupProductsOnce(){
+  try{
+    if(localStorage.getItem('ws3_prod_grouped')==='1')return;
+    const sy=window.ws3Sync;
+    if(sy&&sy.shared&&!(sy.ready&&sy.enabled))return;
+    groupSimilarProducts();rebuildProductMap();
+    localStorage.setItem('ws3_products',JSON.stringify(products));
+    localStorage.setItem('ws3_prod_grouped','1');
+  }catch(e){console.warn('[품목 묶기]',e);}
+}
 // === 품목 순서 · 번호 ===
 // 분류(A→B) 순서로 모으고, 분류 안 순서대로 A01, A02… 다시 매김 (100개 넘으면 세 자리)
 function renumberProducts(){
@@ -3535,7 +3577,7 @@ async function autoSyncPoll(){
         try{localStorage.setItem('ws3_'+k,typeof v==='string'?v:JSON.stringify(v));}catch(e){}
       });
       // 메모리 재로드
-      loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();
+      loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();autoGroupProductsOnce();
       recalcNextId();loadWeek();renderReport();renderFilterBar();renderInventory();renderAlerts();
       if(currentTab==='history')renderHistory();
       if(currentTab==='tasks')renderTaskHistory();
@@ -3603,7 +3645,7 @@ function friendlyKeyName(key){
   return key;
 }
 function reloadAllFromStorage(){
-  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();
+  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();autoGroupProductsOnce();
   recalcNextId();loadWeek();renderReport();renderFilterBar();renderInventory();renderAlerts();
   if(currentTab==='history')renderHistory();
   if(currentTab==='tasks')renderTaskHistory();
@@ -3618,7 +3660,7 @@ function isUserEditing(){
   return !!(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)&&!document.getElementById('purchaseRoot'));
 }
 function reloadDataOnly(){ // 화면은 그대로 두고 목록 데이터만 최신으로 (그래야 이어서 저장해도 남의 것이 안 지워짐)
-  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();recalcNextId();
+  loadProducts();loadHistory();loadHolidays();loadBuildings();loadPlans();loadRooms();loadLeaves();loadRefs();loadRepairs();dedupeProducts();autoGroupProductsOnce();recalcNextId();
 }
 function applyRemoteChanges(){
   if(isUserEditing()){ // 입력 중이면 화면 다시 그리기만 끝날 때까지 미룸
