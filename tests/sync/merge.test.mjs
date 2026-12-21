@@ -22,4 +22,6 @@ const P=(id,code,name,stock)=>({id,code,name,cat:'A',unit:'개',stock,tin:stock,
 { const r=merge(undefined,[P(1,'A01','도어록',37),P(2,'A02','경첩',5)],[P(1,'A01','도어록',35),P(2,'A02','경첩',5)]);
   assert.equal(r.length,2);assert.deepEqual(r.map(x=>x.code),['A01','A02']);n++;console.log('PASS 재고: 기준 없이 같은 품목코드 → 복사본 만들지 않고 하나로'); }
 t('재고: 서로 다른 품목 추가(같은 번호) → 둘 다 남음',[P(1,'A01','a',1)],[P(1,'A01','a',1),P(2,'A02','내것',1)],[P(1,'A01','a',1),P(2,'A03','남것',1)],[P(1,'A01','a',1),P(2,'A03','남것',1),P(3,'A02','내것',1)]);
+{ const r=merge(undefined,[P(1,'A01','a',1),P(31,'A31','내가 추가',2)],[P(1,'A01','a',1),P(31,'A31','남이 추가',3)]);
+  assert.equal(r.length,3);assert.deepEqual(r.map(x=>x.name).sort(),['a','남이 추가','내가 추가']);n++;console.log('PASS 재고: 동시에 추가해 번호·코드가 같아도 이름이 다르면 둘 다 남음'); }
 console.log(n+' 통과');
