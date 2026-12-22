@@ -1,6 +1,28 @@
 {
- "updatedAt": "2026-12-21T00:32:16.771Z",
+ "updatedAt": "2026-12-22T02:45:59.726Z",
  "items": [
+  {
+   "id": "nars-analysis-50136",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "LH 개혁의 쟁점과 과제 - LH 개혁, 무엇을 위해 어떻게 해야 하나?",
+   "date": "2026-12-22",
+   "meta": "NARS 현안분석 452호 · 장경석,하회민",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50136",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "nars-analysis-50131",
+   "sourceId": "nars-analysis",
+   "sourceName": "연구보고서(NARS 현안분석)",
+   "title": "지방 상가 공실 해결책은 무엇인가?",
+   "date": "2026-12-21",
+   "meta": "NARS 현안분석 451호 · 이동관",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50131",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "issue-point-50127",
    "sourceId": "issue-point",
@@ -559,34 +581,6 @@
    "date": "2026-09-30",
    "meta": "NARS 입법·정책 186호 · 허민숙 외 2인",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=49679",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "nars-analysis-49641",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "호르무즈 위기가 드러낸 한국의 에너지 공급망 한계와 과제-수입선 다변화에서 공급망 회복탄력성으로",
-   "date": "2026-09-21",
-   "meta": "NARS 현안분석 432호 · 최정윤,유재국",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49641",
-   "tracks": [
-    "semiconductor",
-    "energy"
-   ],
-   "keywords": [
-    "공급망",
-    "에너지"
-   ]
-  },
-  {
-   "id": "nars-analysis-49632",
-   "sourceId": "nars-analysis",
-   "sourceName": "연구보고서(NARS 현안분석)",
-   "title": "학교 안 혐오·차별 대응의 ‘빈틈’ - 교육부 가이드북의 ‘성소수자’ 관련 내용 삭제에 대한 검토와 개선방안",
-   "date": "2026-09-18",
-   "meta": "NARS 현안분석 431호 · 김범주,허민숙",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49632",
    "tracks": [],
    "keywords": []
   },
