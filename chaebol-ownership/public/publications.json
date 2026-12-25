@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-23T01:30:01.717Z",
+ "updatedAt": "2026-12-25T01:29:10.523Z",
  "items": [
+  {
+   "id": "issue-point-50151",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "보건의료 AI가 또 다른 건강격차를 만들지 않으려면 : ‘건강 형평성’ 관점에서의 AI 활용 쟁점과 국제기구의 AI 정책 권고",
+   "date": "2026-12-24",
+   "meta": "이슈와논점 2575호 · 한진옥",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50151",
+   "tracks": [],
+   "keywords": [
+    "AI",
+    "의료"
+   ]
+  },
+  {
+   "id": "issue-point-50149",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "AI 출시 전 안전성 점검, 누가 무엇을 어떻게? “AI안전연구소” 역량 강화해야",
+   "date": "2026-12-24",
+   "meta": "이슈와논점 2574호 · 정준화,박지선",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50149",
+   "tracks": [],
+   "keywords": [
+    "AI"
+   ]
+  },
+  {
+   "id": "issue-point-50144",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "공정한 대학입학전형 원서접수 시행을 위한 과제: 수시 원서접수 전산시스템 장애를 중심으로",
+   "date": "2026-12-23",
+   "meta": "이슈와논점 2573호 · 조인식",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50144",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "issue-point-50143",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "AI 기반 자율살상무기체계에 대한 국제법적 규제 논의 - 국제 동향과 국내 과제를 중심으로 -",
+   "date": "2026-12-23",
+   "meta": "이슈와논점 2572호 · 조유미",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50143",
+   "tracks": [],
+   "keywords": [
+    "AI"
+   ]
+  },
   {
    "id": "publication-50140",
    "sourceId": "publication",
@@ -377,17 +428,6 @@
    "keywords": []
   },
   {
-   "id": "issue-point-49979",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "국민주권 실현을 위한 국회 청원심사, 어떻게 개선할 것인가?",
-   "date": "2026-12-03",
-   "meta": "이슈와논점 2555호 · 전진영",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49979",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "nars-analysis-49956",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -398,32 +438,6 @@
    "tracks": [],
    "keywords": [
     "AI"
-   ]
-  },
-  {
-   "id": "issue-point-49963",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "기후위기 시대, 국가유산보호 정책은 어떻게 달라져야 하나 EU·영국·일본 사례로 본 정책 변화 방향",
-   "date": "2026-12-02",
-   "meta": "이슈와논점 2554호 · 유의정",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49963",
-   "tracks": [],
-   "keywords": [
-    "기후"
-   ]
-  },
-  {
-   "id": "issue-point-49953",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "조립하고 움직이는 의료시설, 의료취약지에서 활용하려면?",
-   "date": "2026-12-01",
-   "meta": "이슈와논점 2553호 · 한진옥",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49953",
-   "tracks": [],
-   "keywords": [
-    "의료"
    ]
   },
   {
@@ -449,19 +463,6 @@
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=49912",
    "tracks": [],
    "keywords": []
-  },
-  {
-   "id": "issue-point-49903",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "거부권과 견제 사이, 트럼프 행정부 후반기 전망: 2026년 미국 중간선거 결과와 대미 의회외교 강화 등 정책적 함의",
-   "date": "2026-11-26",
-   "meta": "이슈와논점 2552호 · 송진미,김도희",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=49903",
-   "tracks": [],
-   "keywords": [
-    "선거"
-   ]
   },
   {
    "id": "policy-report-49891",
