@@ -1,6 +1,44 @@
 {
- "updatedAt": "2026-12-27T00:57:32.225Z",
+ "updatedAt": "2026-12-28T01:24:41.787Z",
  "items": [
+  {
+   "id": "publication-50170",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "국회의장직속 기본사회 자문위원회 공동주최 토론회- 기본사회 실현을 위한 기본교육의 의의와 정책방향",
+   "date": "2026-12-28",
+   "meta": "NARS 브리프 197호 · 배재현,김나정",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50170",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "publication-50167",
+   "sourceId": "publication",
+   "sourceName": "국회입법조사처_발간물",
+   "title": "국회입법조사처 재정금융과 전문가 간담회 개최 - 디지털자산 시대의 금융감독 쟁점과 입법과제",
+   "date": "2026-12-28",
+   "meta": "NARS 브리프 196호 · 편은비",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50167",
+   "tracks": [
+    "finance"
+   ],
+   "keywords": [
+    "금융",
+    "재정"
+   ]
+  },
+  {
+   "id": "impact-analysis-50168",
+   "sourceId": "impact-analysis",
+   "sourceName": "연구보고서(입법영향분석보고서)",
+   "title": "중대한 환자안전사고 의무보고 제도의 입법영향분석",
+   "date": "2026-12-27",
+   "meta": "NARS 입법영향분석 67호 · 김주경 외 2인",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0152&brdSeq=50168",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "issue-point-50151",
    "sourceId": "issue-point",
@@ -236,17 +274,6 @@
    "keywords": [
     "제약"
    ]
-  },
-  {
-   "id": "publication-50054",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "국회입법조사처·통일부 공동 개최 세미나 -갈등을 넘어 한반도 평화공존의 제도화를 위한 국회의 역할",
-   "date": "2026-12-14",
-   "meta": "NARS 브리프 190호 · 이승열",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50054",
-   "tracks": [],
-   "keywords": []
   },
   {
    "id": "nars-analysis-50052",
@@ -988,17 +1015,6 @@
    "keywords": [
     "고용"
    ]
-  },
-  {
-   "id": "impact-analysis-32567",
-   "sourceId": "impact-analysis",
-   "sourceName": "연구보고서(입법영향분석보고서)",
-   "title": "총기안전관리 규제강화의 입법영향분석",
-   "date": "2020-12-04",
-   "meta": "NARS 입법영향분석 47호 · 김현정",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0152&brdSeq=32567",
-   "tracks": [],
-   "keywords": []
   }
  ],
  "statuses": [
@@ -1030,7 +1046,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 6
+   "count": 7
   }
  ]
 }
