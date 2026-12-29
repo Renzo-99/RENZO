@@ -1,6 +1,43 @@
 {
- "updatedAt": "2026-12-28T01:24:41.787Z",
+ "updatedAt": "2026-12-29T03:48:14.802Z",
  "items": [
+  {
+   "id": "issue-point-50176",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "해외 미디어 규제의 다양성에 대한 정치경제적 분석 : 국내 방송·OTT 통합미디어법 추진에 주는 시사점",
+   "date": "2026-12-29",
+   "meta": "이슈와논점 2576호 · 최진응",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50176",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "policy-report-50174",
+   "sourceId": "policy-report",
+   "sourceName": "연구보고서(입법·정책보고서)",
+   "title": "글로벌 사우스 전략 경쟁과 동남아시아 : 미·중·일·유럽의 외교전략과 의회외교",
+   "date": "2026-12-29",
+   "meta": "NARS 입법·정책 192호 · 박명희 외 3인",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=50174",
+   "tracks": [],
+   "keywords": []
+  },
+  {
+   "id": "policy-report-50171",
+   "sourceId": "policy-report",
+   "sourceName": "연구보고서(입법·정책보고서)",
+   "title": "북한이탈주민 정착지원 강화를 위한 하나센터 운영 개선과제",
+   "date": "2026-12-28",
+   "meta": "NARS 입법·정책 191호 · 정경윤 외 4인",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=50171",
+   "tracks": [
+    "security"
+   ],
+   "keywords": [
+    "북한"
+   ]
+  },
   {
    "id": "publication-50170",
    "sourceId": "publication",
@@ -206,17 +243,6 @@
    "keywords": []
   },
   {
-   "id": "publication-50065",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "국회입법조사처 대통령직속 빛의위원회 공동 개최 국민주권의 날(12.3) 기념 세미나 -국회 권한 침해사를 통해 본 헌정 위기 극복",
-   "date": "2026-12-16",
-   "meta": "NARS 브리프 192호 · 안은진",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50065",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "nars-analysis-50060",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -237,17 +263,6 @@
    "date": "2026-12-15",
    "meta": "NARS 입법·정책 190호 · 전진영,김현아",
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=50062",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "publication-50059",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "노인 자살 고위험군 조기발견 체계와 인권보장 방안 모색",
-   "date": "2026-12-15",
-   "meta": "NARS 브리프 191호 · 이윤경",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50059",
    "tracks": [],
    "keywords": []
   },
@@ -442,17 +457,6 @@
    "keywords": [
     "의료"
    ]
-  },
-  {
-   "id": "issue-point-50004",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "외국인 아동 출생등록제도 미도입, 인권사각지대로 둘 것인가? - 헌법재판소 결정과 입법과제 -",
-   "date": "2026-12-06",
-   "meta": "이슈와논점 2556호 · 한경석",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50004",
-   "tracks": [],
-   "keywords": []
   },
   {
    "id": "nars-analysis-49956",
@@ -800,30 +804,6 @@
    "keywords": []
   },
   {
-   "id": "policy-report-48444",
-   "sourceId": "policy-report",
-   "sourceName": "연구보고서(입법·정책보고서)",
-   "title": "‘내 집에서 생을 마감할 권리’를 위한 자택임종 활성화 방안 - 초고령사회와 다사(多死) 사회 시대 자택임종의 쟁점과 향후 과제 -",
-   "date": "2025-11-20",
-   "meta": "NARS 입법·정책 172호 · 이윤경",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=48444",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "policy-report-48412",
-   "sourceId": "policy-report",
-   "sourceName": "연구보고서(입법·정책보고서)",
-   "title": "미국·영국 의회의 의원과 보좌직원 관계: 고용계약과 고충처리제도를 중심으로",
-   "date": "2025-11-11",
-   "meta": "NARS 입법·정책 171호 · 전진영",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0156&brdSeq=48412",
-   "tracks": [],
-   "keywords": [
-    "고용"
-   ]
-  },
-  {
    "id": "impact-analysis-48041",
    "sourceId": "impact-analysis",
    "sourceName": "연구보고서(입법영향분석보고서)",
@@ -1046,7 +1026,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 7
+   "count": 5
   }
  ]
 }
