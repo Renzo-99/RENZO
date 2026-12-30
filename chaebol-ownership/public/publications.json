@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-29T03:48:14.802Z",
+ "updatedAt": "2026-12-30T01:59:21.828Z",
  "items": [
+  {
+   "id": "issue-point-50182",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "물가연동에 적극적인 소득세제, 불가능한가?",
+   "date": "2026-12-30",
+   "meta": "이슈와논점 2579호 · 임재범",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50182",
+   "tracks": [
+    "finance"
+   ],
+   "keywords": [
+    "세제"
+   ]
+  },
+  {
+   "id": "issue-point-50180",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "공업용수 원가에 기후위기 대응 비용을 구분해 산정해야 -호남권 반도체 산업단지 사례를 중심으로",
+   "date": "2026-12-30",
+   "meta": "이슈와논점 2578호 · 김경민",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50180",
+   "tracks": [
+    "semiconductor"
+   ],
+   "keywords": [
+    "반도체",
+    "기후"
+   ]
+  },
+  {
+   "id": "issue-point-50178",
+   "sourceId": "issue-point",
+   "sourceName": "연구보고서(이슈와 논점)",
+   "title": "스페인 총선 결과와 유럽 극우 확산의 영향",
+   "date": "2026-12-29",
+   "meta": "이슈와논점 2577호 · 심성은",
+   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50178",
+   "tracks": [],
+   "keywords": []
+  },
   {
    "id": "issue-point-50176",
    "sourceId": "issue-point",
@@ -232,17 +274,6 @@
    "keywords": []
   },
   {
-   "id": "publication-50070",
-   "sourceId": "publication",
-   "sourceName": "국회입법조사처_발간물",
-   "title": "국회의장직속 기본사회 자문위원회 공동 주최 - 2026 기본사회 국제포럼 주요 논의와 향후 과제",
-   "date": "2026-12-16",
-   "meta": "NARS 브리프 193호 · 류영아",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=50070",
-   "tracks": [],
-   "keywords": []
-  },
-  {
    "id": "nars-analysis-50060",
    "sourceId": "nars-analysis",
    "sourceName": "연구보고서(NARS 현안분석)",
@@ -416,47 +447,6 @@
    "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0155&brdSeq=50011",
    "tracks": [],
    "keywords": []
-  },
-  {
-   "id": "issue-point-50014",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "정부출연연구기관 첫 기본계획, 무엇을 준비해야 하나? 타 정책과 연계, 출연연 의견 반영, 하위 규범 정비를 중심으로",
-   "date": "2026-12-08",
-   "meta": "이슈와논점 2559호 · 권성훈",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50014",
-   "tracks": [],
-   "keywords": []
-  },
-  {
-   "id": "issue-point-50009",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "미국 바이낸스(Binance) 사태로 본 북한의 사이버 금융 해킹과 우리의 대응 과제",
-   "date": "2026-12-07",
-   "meta": "이슈와논점 2558호 · 이승열",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50009",
-   "tracks": [
-    "security",
-    "finance"
-   ],
-   "keywords": [
-    "북한",
-    "금융"
-   ]
-  },
-  {
-   "id": "issue-point-50007",
-   "sourceId": "issue-point",
-   "sourceName": "연구보고서(이슈와 논점)",
-   "title": "반복되는 지방의료원 관련 입법 논의, 제22대 국회의 과제는? 지방의료원 관련 법률안의 발의·심사 현황과 미해결 입법과제",
-   "date": "2026-12-07",
-   "meta": "이슈와논점 2557호 · 한진옥",
-   "link": "https://www.nars.go.kr/report/view.do?cmsCode=CM0018&brdSeq=50007",
-   "tracks": [],
-   "keywords": [
-    "의료"
-   ]
   },
   {
    "id": "nars-analysis-49956",
@@ -1026,7 +1016,7 @@
    "id": "publication",
    "name": "국회입법조사처_발간물",
    "ok": true,
-   "count": 5
+   "count": 4
   }
  ]
 }
